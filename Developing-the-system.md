@@ -1,7 +1,9 @@
 The first thing you'll need to do is clone the repository (just like with any other project).
 Then you need to contact Ed over at [Online Scout Manager](https://www.onlinescoutmanager.co.uk) to get an API ID and token.
 
-Once you have this information run the setup.rb script in the root of the repository and answer the questions and do as it says, you should then be good to go. This information is stored in a configuration file which is excluded from the repository. You will be asked for:
+You'll also need to goto [recaptcha](http://recaptcha.net/whyrecaptcha.html) and get a private/public key pair.
+
+Once you have this information run the setup.rb script in the root of the repository and answer the questions and do as it says, you should then be good to go. Some of this information is stored in a configuration file which is excluded from the repository, the rest you need to put into some environment variables. You will be asked for:
 
 1. Mail Server settings - in the development environment emails are actually sent to you (with the 'real' recipient(s) prepended to the subject), you will need:
     * Your SMTP server address
