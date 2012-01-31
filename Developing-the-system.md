@@ -11,3 +11,10 @@ Once you have this information run the setup.rb script in the root of the reposi
     * Your SMTP server domain (probably blank these days but some servers need it)
     * Your SMTP username
     * Your SMTP password
+
+
+For each of the environment variables their is a hierarchy of:
+1. osmx_variable_name_environment
+2. osmx_variable_name
+3. variable_name
+environment should be replaced with the rails environment the code is currently running in (test, development, staging or production).
