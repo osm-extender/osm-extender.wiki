@@ -10,8 +10,11 @@ In order to run the Online Scout Manager Extender System you need to follow thes
     * osmx_recaptcha_private_key - the private key
 1. Integrate it into your web serving architecture (running OSMX in the production environment uses unicorn).
 
+
 For each of the environment variables their is a hierarchy of:
+
 1. osmx_variable_name_environment
 2. osmx_variable_name
 3. variable_name
+
 environment should be replaced with the rails environment the code is currently running in (test, development, staging or production).
