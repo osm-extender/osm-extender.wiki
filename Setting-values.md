@@ -4,3 +4,10 @@ The system contains a number of settings which are stored in the database table 
 * "notifier mailer - from" - which email address notification messages should claim to be from.
 * "user mailer - from" - which email address user account messages should claim to be from.
 * "signup code" - a code which must be supplied to create an account (useful for temporarily limiting signups).
+* "user mailer - from" - which email address reminder emails should claim to be from.
+* "user mailer - send failed to" - which email address to send debugging information from failed email reminder messages to.
+* "OSM API - id" - The ID you got from Ed at OSM
+* "OSM API - token" - The token you got from Ed at OSM
+* "OSM API - name" - The name your API has on OSM's External Access tab
+* "ReCAPTCHA - public key" - The public key you got from ReCAPTCHA
+* "ReCAPTCHA - private key" - The private key you got from ReCAPTCHA
