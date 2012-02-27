@@ -11,3 +11,9 @@ The system contains a number of settings which are stored in the database table 
 * "OSM API - name" - The name your API has on OSM's External Access tab
 * "ReCAPTCHA - public key" - The public key you got from ReCAPTCHA
 * "ReCAPTCHA - private key" - The private key you got from ReCAPTCHA
+* "Mail Server - Address" - The address of the SMTP server to use for outgoing email
+* "Mail Server - Port" - The port of the SMTP server to use for outgoing email (this is normally 25)
+* "Mail Server - Domain" - The login domain for the SMTP server to use for outgoing email
+* "Mail Server - Username" - The login username for the SMTP server to use for outgoing email
+* "Mail Server - Password" - The login password for the SMTP server to use for outgoing email
+* "Mail Server - Development recipient" (Development environment only) - Where to actually send emails when running in the development environment.
