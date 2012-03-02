@@ -22,3 +22,5 @@ In order to run the Online Scout Manager Extender System you need to follow thes
 
 1. Create any config/environments/#{Rails.env}_custom.rb files which you need to (this way any changes you need to make to the environment settings won't be removed by an update)
 1. Integrate it into your web serving architecture (running OSMX in the production environment uses unicorn).
+
+Don't forget to precompile the assets for production - "RAILS_ENV=production rake assets:precompile"
