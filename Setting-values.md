@@ -5,8 +5,8 @@ The system contains a number of settings which are stored in the database table 
 * "notification mailer - send exception to" - where emails about exceptions be sent to.
 * "user mailer - from" - which email address user account messages should claim to be from.
 * "signup code" - a code which must be supplied to create an account (useful for temporarily limiting signups).
-* "user mailer - from" - which email address reminder emails should claim to be from.
-* "user mailer - send failed to" - which email address to send debugging information from failed email reminder messages to.
+* "reminder mailer - from" - which email address reminder emails should claim to be from.
+* "notifier mailer - send failed reminder to" - which email address to send debugging information from failed email reminder messages to.
 * "OSM API - id" - The ID you got from Ed at OSM
 * "OSM API - token" - The token you got from Ed at OSM
 * "OSM API - name" - The name your API has on OSM's External Access tab
