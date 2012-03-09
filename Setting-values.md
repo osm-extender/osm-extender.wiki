@@ -2,6 +2,7 @@ The system contains a number of settings which are stored in the database table 
 
 * "contact us - to" - which email address submissions of the contact us form should be sent to.
 * "notifier mailer - from" - which email address notification messages should claim to be from.
+* "notification mailer - send exception to" - where emails about exceptions be sent to.
 * "user mailer - from" - which email address user account messages should claim to be from.
 * "signup code" - a code which must be supplied to create an account (useful for temporarily limiting signups).
 * "user mailer - from" - which email address reminder emails should claim to be from.
