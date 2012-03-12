@@ -17,4 +17,3 @@ The system contains a number of settings which are stored in the database table 
 * "Mail Server - Domain" - The login domain for the SMTP server to use for outgoing email
 * "Mail Server - Username" - The login username for the SMTP server to use for outgoing email
 * "Mail Server - Password" - The login password for the SMTP server to use for outgoing email
-* "Mail Server - Development recipient" (Development environment only) - Where to actually send emails when running in the development environment.
