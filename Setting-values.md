@@ -17,3 +17,4 @@ The system contains a number of settings which are stored in the database table 
 * "Mail Server - Domain" - The login domain for the SMTP server to use for outgoing email
 * "Mail Server - Username" - The login username for the SMTP server to use for outgoing email
 * "Mail Server - Password" - The login password for the SMTP server to use for outgoing email
+* "maximum settings age" - How long the site's settings should be kept in memory before rereading from the database. This should be a number followed by a unit of time e.g. "10 minutes" or "1 hour"
