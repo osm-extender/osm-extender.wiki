@@ -4,7 +4,9 @@ In order to run the Online Scout Manager Extender System you need to follow thes
 1. Contact Ed at [Online Scout Manager](https://www.onlinescoutmanager.co.uk) to get an API ID and token
 1. Goto [recaptcha](http://recaptcha.net/whyrecaptcha.html) and setup a private/public key pair
 1. Copy config/database.yml.example to config/database.yml and edit it to match your environment
-1. Setup the database as normal for a rails app (rake db:setup), when you do this you will be prompted for the following information:
+1. Creae your database (rake db:create)
+1. Load the database schema (rake db:migrate)
+1. Seed the database (rake db:seed), when you do this you will be prompted for the following information:
      * The OSM API details you got above.
      * The ReCAPTCHA keys you got above.
      * The sign up code (if any) you want to use to limit signups.
