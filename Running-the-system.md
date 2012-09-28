@@ -27,3 +27,4 @@ In order to run the Online Scout Manager Extender System you need to follow thes
 1. Fetch the submodules - "git submodule init" then "git submodule update"
 1. Pre compile the asssets - "RAILS_ENV=production bundle exec rake assets:precompile"
 1. Integrate it into your web serving architecture (running OSMX in the production environment uses unicorn).
+1. Start the delayed_job daemon (you'll probably want to create an init.d etc. files for this)
