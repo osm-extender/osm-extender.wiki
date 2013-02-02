@@ -1,7 +1,7 @@
 In order to run the Online Scout Manager Extender System you need to follow these steps.
 
 1. Clone the git repository
-1. Ensure you have the right gems "bundle install"
+1. Ensure you have the right gems "bundle install --without development test" (or just "bundle install" if you want to do some development of OSMX)
 1. Contact Ed at [Online Scout Manager](https://www.onlinescoutmanager.co.uk) to get an API ID and token
 1. Goto [recaptcha](http://recaptcha.net/whyrecaptcha.html) and setup a private/public key pair
 1. Copy config/database.yml.example to config/database.yml and edit it to match your environment
