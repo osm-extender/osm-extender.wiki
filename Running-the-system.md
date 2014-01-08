@@ -1,10 +1,12 @@
 In order to run the Online Scout Manager Extender System you need to follow these steps.
 
 1. Clone the git repository
+1. Fetch the submodules - "git submodule init" then "git submodule update"
 1. Ensure you have the right gems "bundle install --without development test" (or just "bundle install" if you want to do some development of OSMX)
-1. Contact Ed at [Online Scout Manager](https://www.onlinescoutmanager.co.uk) to get an API ID and token
-1. Goto [recaptcha](http://recaptcha.net/whyrecaptcha.html) and setup a private/public key pair
-1. Copy config/database.yml.example to config/database.yml and edit it to match your environment
+1. Contact Ed at [Online Scout Manager](https://www.onlinescoutmanager.co.uk) to get an API ID and token, make a note of these as you'll need them later 
+1. Goto [recaptcha](http://recaptcha.net/whyrecaptcha.html) and setup a private/public key pair, make a note of these as you'll need them later
+1. Copy all *.example files in config (and its subdirectories) to * and edit them to match your environment
+1. Create any config/environments/#{Rails.env}_custom.rb files which you need to (this way any changes you need to make to the environment settings won't be removed by an update)
 1. Creae your database "RAILS_ENV=production bundle exec rake db:create"
 1. Load the database schema "RAILS_ENV=production bundle exec rake db:migrate"
 1. Seed the database "RAILS_ENV=production bundle exev rake db:seed", when you do this you will be prompted for the following information:
@@ -17,8 +19,7 @@ In order to run the Online Scout Manager Extender System you need to follow thes
      * The email address reminder emails should claim to be from.
      * The email address to send debugging information from failed email reminder messages to.
 
-1. Create any config/environments/#{Rails.env}_custom.rb files which you need to (this way any changes you need to make to the environment settings won't be removed by an update)
-1. Fetch the submodules - "git submodule init" then "git submodule update"
 1. Pre compile the asssets - "RAILS_ENV=production bundle exec rake assets:precompile"
 1. Integrate it into your web serving architecture (running OSMX in the production environment uses unicorn).
+1. Setup cron (or other scheduler) to run the required [rake tasks](/robertgauld/OSMExtender/wiki/Custom-rake-tasks)
 1. Start the delayed_job daemon (you'll probably want to create an init.d etc. files for this)
