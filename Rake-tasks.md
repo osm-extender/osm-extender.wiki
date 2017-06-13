@@ -12,3 +12,4 @@ Some rake tasks have been provided to make the administration and management of 
     - scheduled:statistics - this will gather site statistics for the days they have not been done for. This will speed up the viewing of statistics graphs as well as making the data marginally more accurate.
 * scheduled:hourly - this will run:
     - scheduled:delete\_old\_sessions - this will delete old sessions from the database, helping increase the security of the system.
+    - scheduled:delete\_nonactivated\_users - this will delete nonactivated users whose token has expired
