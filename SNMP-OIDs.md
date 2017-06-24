@@ -10,8 +10,12 @@ REDIS CACHE
 2.1       => Gauge: Configured maximum RAM usage
 2.2       => Gauge: Current RAM usage
 2.3       => Gauge: Number of keys
-2.4       => Gauge: Number of cache hits
-2.5       => Gauge: Number of cache misses
+2.4       => Gauge: Number of cache hits (deprecated)
+2.4.0     => Gauge: Number of cache hits
+2.4.1     => Gauge: Percentage of cache attempts which were a hit (multiplied by 100)
+2.5       => Gauge: Number of cache misses (deprecated)
+2.5.0     => Gauge: Number of cache misses
+2.5.1     => Gauge: Percentage of cache attempts which were a miss (multiplied by 100)
 2.6       => Gauge: Number of cache attempts (hits + misses)
 
 USERS
