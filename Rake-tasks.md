@@ -1,5 +1,6 @@
 Some rake tasks have been provided to make the administration and management of a site easier, these are:
 
+* app:setup - this will setup the application for first use.
 * scheduled:monthly - this will run:
     - scheduled:clean:all - this will run:
         * scheduled:clean:balanced\_programme\_cache - this will delete the cached data used by the balanced programme checker for any term which has not been accessed in the last year.
