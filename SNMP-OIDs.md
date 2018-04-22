@@ -1,4 +1,4 @@
-The SNMP Rake task exports the followind OIDs.
+The SNMP Rake task exports the following OIDs.
 
 ```
 The following are appended to the base oid supplied to the rake task:
@@ -24,6 +24,19 @@ USERS
 3.2       => Gauge: Activated users (but not connected to OSM)
 3.3       => Gauge: Connected users
 
+DATABASE SIZE
+5.1.0     => Gauge: Database record count
+5.2.0     => Gauge: Database total size (in bytes)
+
+DATABASE TABLES
+6.1.index => String: Model name
+6.2.index => String: Table name
+6.3.index => Gauge: Number of records
+6.4.index => Gauge: Size (in bytes) of table
+```
+
+No longer used:
+```
 SESSIONS
 4.1.0     => Gauge: Total
 4.1.1     => Gauge: User sessions
@@ -34,14 +47,4 @@ SESSIONS
 4.3.0     => Gauge: Average duration of sessions (seconds between creation and last update)
 4.3.1     => Gauge: Average duration of user sessions
 4.3.2     => Gauge: Average duration of guest sessions
-
-DATABASE SIZE
-5.1.0     => Gauge: Database record count
-5.2.0     => Gauge: Database total size (in bytes)
-
-DATABASE TABLES
-6.1.index => String: Model name
-6.2.index => String: Table name
-6.3.index => Gauge: Number of records
-6.4.index => Gauge: Size (in bytes) of table
 ```
